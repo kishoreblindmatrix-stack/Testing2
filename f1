@@ -1,0 +1,4 @@
+git rebase --continue
+# or if you want to cancel it:
+git rebase --abort
+
